@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ParBa, votre assistante pour la gestion des absences et des remplacements.">
+    <title>ParBa - Votre assistante</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <a href="#accueil"><img src="../images/ParBa.png" alt="Logo ParBa" class="logo"></a>
+
+        <nav class="navbar" aria-label="Navigation principale">
+            <a href="#accueil">Accueil</a>
+            <a href="#apropos">À propos</a>
+            <a href="#partenaire">Partenaire</a>
+            <a href="#temoignage">Témoignage</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav">
+            <a href="#">Connexion</a>
+            <a href="#">Inscription</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="accueil" class="accueil">
+            <div class="hero">
+                <div class="para">
+                    <p class="surtitre">Votre assistante !</p>
+                    <h1>ParBa</h1>
+                    <p>La gestion des remplacements est devenue un enjeu structurant pour les établissements sanitaires et médico-sociaux.</p>
+                    <div class="lien">
+                        <a href="#contact" class="btn btn1">
+                            Commencer
+                            <i class="fas fa-cloud" aria-hidden="true"></i>
+                        </a>
+
+                        <a href="#partenaire" class="btn btn2">
+                            Mon réseau
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-img">
+                    <img src="../images/Tech Life Remote Life.png" alt="Illustration de ParBa">
+                </div>
+            </div>
+        </section>
+        <section id="apropos" class="aparba">
+            <h2>ParBa</h2>
+            <p class="p1">La gestion des remplacements est devenue un enjeu structurant pour les établissements sanitaires et médico-sociaux.</p>
+            <p class="p2">
+                Face à l’absentéisme et à l’accroissement temporaire d’activité, parfois imprévisible dans le temps, la gestion des remplacements est devenue un enjeu structurant pour les établissements sanitaires et médico-sociaux. Les outils actuels sont chronophages et peu efficients. ParBa propose une solution digitale simple et efficace, adaptée aux besoins de toutes les structures.
+                <br><br>
+                ParBa a été pensé pour révolutionner la gestion des ressources humaines dans la santé. Cette solution de pilotage des absences et des remplacements de personnel, 100 % en ligne, permet aux établissements sanitaires et médico-sociaux de gérer leur personnel (agents, salariés et vacataires).
+            </p>
+        </section>
+
+        <section id="partenaire" class="section">
+            <div class="bar"></div>
+            <h2>Nos partenaires</h2>
+            <div class="nosPar">
+                <span class="fleche" aria-hidden="true">◀</span>
+                <img src="../images/BOOSTER LOGO-2.png" alt="Logo du partenaire Booster">
+                <img src="../images/BOOSTER LOGO.png" alt="Logo du partenaire Booster">
+                <img src="../images/defarsci.png" alt="Logo du partenaire Defar Sci">
+                <span class="fleche" aria-hidden="true">◀</span>
+            </div>
+        </section>
+
+        <section id="temoignage" class="temoignages section">
+            <div class="bar"></div>
+            <h2>Ils nous font confiance !</h2>
+            <div class="conteneur">
+                <span class="fleche fleche-temoignage" aria-hidden="true">◀</span>
+                <article class="carte">
+                    <img src="../images/Ellipse 1.png" alt="Portrait d’Adams Smith" class="photo">
+                    <h3>Adams Smith</h3>
+                    <p class="poste">General manager</p>
+                    <p class="description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean id in posuere id leo, auctor aliquam feugiat fermentum. Aliquam integer ullamcorper tortor ac quis tortor. Pulvinar nisl sed.</p>
+                </article>
+                <article class="carte">
+                    <img src="../images/Ellipse 2.png" alt="Portrait de Juliette Faye" class="photo">
+                    <h3>Juliette Faye</h3>
+                    <p class="poste">Self Care</p>
+                    <p class="description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean id in posuere id leo, auctor aliquam feugiat fermentum. Aliquam integer ullamcorper tortor ac quis tortor. Pulvinar nisl sed.</p>
+                </article>
+                <span class="fleche fleche-temoignage" aria-hidden="true">◀</span>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="bar"></div>
+            <h2>Contact</h2>
+            <form action="#" method="post" class="contact-form">
+                <label for="name">Nom complet</label>
+                <input type="text" id="name" name="name" autocomplete="name" required>
+
+                <label for="structure">Structure</label>
+                <input type="text" id="structure" name="structure" required>
+
+                <label for="email">Adresse mail</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>ParBa</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc auctor est et ultricies. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc auctor est et ultricies.</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>À Propos</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Euismod dignissim tortor nam tincidunt donec. Vulputate tortor nulla aliquam sed scelerisque. Nunc, diam vestibulum purus eu. Eu placerat vitae at.</p>
+            </div>
+
+            <div class="social-right" aria-label="Réseaux sociaux">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+
+        <div class="social-center" aria-label="Réseaux sociaux">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+
+        <p class="copyright">COPYRIGHT 2021 | DEFAR SCI - Tous droits réservés</p>
+    </footer>
+</body>
+</html>
